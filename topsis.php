@@ -120,6 +120,7 @@ usort($hasil, function ($a, $b) {
 
 <head>
     <title>TOPSIS</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>

@@ -59,6 +59,7 @@ if (isset($_POST['hitung'])) {
 
 <head>
     <title>AHP - Bobot Kriteria</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>

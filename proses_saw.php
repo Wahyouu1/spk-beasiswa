@@ -72,6 +72,7 @@ usort($hasil, function ($a, $b) {
 
 <head>
     <title>Hasil SPK Beasiswa</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>

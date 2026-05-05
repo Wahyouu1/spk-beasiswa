@@ -82,6 +82,7 @@ if (isset($_POST['upload'])) {
 
 <head>
     <title>SPK Beasiswa - Input</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
